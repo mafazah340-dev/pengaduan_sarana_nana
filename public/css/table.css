@@ -1,0 +1,889 @@
+/* ================= GENERAL STYLING ================= */
+
+/* 🔥 PAGINATION MERAH */
+.pagination-red .page-item.active .page-link {
+    background-color: #dc3545 !important;
+    border-color: #dc3545 !important;
+    color: white !important;
+}
+
+.pagination-red .page-link {
+    color: #dc3545 !important;
+    border: 1px solid #dee2e6;
+}
+
+.pagination-red .page-link:hover {
+    background-color: rgba(220, 53, 69, 0.1) !important;
+    color: #dc3545 !important;
+}
+
+.pagination-red .page-item.disabled .page-link {
+    color: #6c757d !important;
+    background-color: #f8f9fa;
+}
+
+/* Table styling - Ukuran pas */
+.table-sm th,
+.table-sm td {
+    padding: 0.5rem 0.75rem !important;
+    font-size: 0.85rem !important;
+}
+
+.table-sm thead th {
+    background-color: #f8f9fa;
+    font-weight: 600;
+    font-size: 0.875rem !important;
+}
+
+/* Badge - JURUSAN TIDAK TERPOTONG */
+.badge {
+    font-size: 0.75rem !important;
+    padding: 0.25rem 0.6rem !important;
+    font-weight: 500;
+    white-space: nowrap;
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.badge.bg-success {
+    background-color: #28a745 !important;
+}
+
+.badge-custom {
+    padding: 0.25rem 0.5rem;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: 500;
+}
+
+/* Tooltip untuk jurusan panjang */
+.badge[title]:hover::after {
+    content: attr(title);
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #333;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    white-space: nowrap;
+    z-index: 1000;
+    margin-bottom: 5px;
+}
+
+/* Button */
+.btn-sm {
+    padding: 0.25rem 0.5rem !important;
+    font-size: 0.825rem !important;
+}
+
+.btn-xs {
+    padding: 0.15rem 0.4rem !important;
+    font-size: 0.75rem !important;
+    line-height: 1.3 !important;
+}
+
+.btn-custom-red {
+    background: #dc3545;
+    color: white;
+    border: none;
+    padding: 0.375rem 0.75rem;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.btn-custom-red:hover {
+    background: #c82333;
+    transform: translateY(-1px);
+}
+
+.btn-outline-red {
+    border: 1px solid #dc3545;
+    color: #dc3545;
+    padding: 0.375rem 0.75rem;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-red:hover {
+    background: #dc3545;
+    color: white;
+}
+
+.btn-group-sm .btn-warning:hover {
+    background-color: #e0a800 !important;
+    border-color: #d39e00 !important;
+}
+
+.btn-group-sm .btn-danger:hover {
+    background-color: #c82333 !important;
+    border-color: #bd2130 !important;
+}
+
+/* Search input */
+.input-group-sm {
+    height: 32px !important;
+}
+
+.input-group-xs .form-control,
+.input-group-xs .input-group-text {
+    height: 32px !important;
+    font-size: 0.8rem !important;
+    padding: 0.25rem 0.5rem !important;
+}
+
+.form-control-sm {
+    height: 32px !important;
+    font-size: 0.85rem !important;
+    padding: 0.35rem 0.5rem !important;
+}
+
+.form-control-xs {
+    height: 32px !important;
+    font-size: 0.8rem !important;
+    padding: 0.25rem 0.5rem !important;
+}
+
+.input-group-sm > .input-group-text {
+    padding: 0.35rem 0.5rem !important;
+    font-size: 0.85rem !important;
+}
+
+/* Card styling */
+.card {
+    background: white !important;
+    border-radius: 0.25rem !important;
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(220, 53, 69, 0.1) !important;
+}
+
+.card-red {
+    border: 2px solid #dc3545;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.card-header {
+    padding: 0.75rem 1.25rem !important;
+}
+
+.card-header h6 {
+    font-size: 1rem !important;
+}
+
+.card-body {
+    padding: 0.75rem 1rem !important;
+}
+
+.card-body.p-3 {
+    padding: 1rem !important;
+}
+
+/* Loading spinner */
+.fa-spinner {
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Border merah */
+.border-danger {
+    border-color: #dc3545 !important;
+}
+
+.form-control-sm.border-danger:focus,
+.form-control-xs.border-danger:focus,
+.btn-outline-danger:focus {
+    box-shadow: 0 0 0 0.15rem rgba(220, 53, 69, 0.25) !important;
+}
+
+/* Hover effect untuk table */
+.table-hover tbody tr:hover {
+    background-color: rgba(220, 53, 69, 0.03) !important;
+}
+
+.table-hover tbody tr {
+    transition: background-color 0.15s ease;
+}
+
+/* Loading overlay */
+#loadingOverlay {
+    border-radius: 0.375rem;
+}
+
+/* Text truncate */
+.text-truncate {
+    white-space: nowrap !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+}
+
+.x-small {
+    font-size: 0.75rem !important;
+}
+
+/* ================= MODAL DETAIL LANDSCAPE ================= */
+#detailModal .modal-lg {
+    max-width: 850px !important;
+}
+
+#detailModal .modal-content {
+    border-radius: 6px;
+    border: none;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+    display: flex !important;
+    flex-direction: column !important;
+    max-height: 85vh !important;
+}
+
+#detailModal .modal-header {
+    background: linear-gradient(135deg, #17a2b8 0%, #138496 100%);
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    flex-shrink: 0;
+    padding: 0.5rem 0.75rem !important;
+}
+
+#detailModal .modal-body {
+    flex-grow: 1;
+    overflow: hidden !important;
+    padding: 0 !important;
+}
+
+#detailModal .modal-footer {
+    flex-shrink: 0;
+    padding: 0.5rem 0.75rem !important;
+}
+
+/* Row layout untuk landscape */
+#detailModal .row {
+    height: 100% !important;
+    margin: 0 !important;
+}
+
+#detailModal .col-md-7,
+#detailModal .col-md-5 {
+    height: 100% !important;
+    padding: 0 !important;
+}
+
+/* Kolom kiri */
+#detailModal .col-md-7 > div {
+    height: 100% !important;
+    overflow-y: auto !important;
+    padding: 0.75rem;
+}
+
+/* Kolom kanan (foto) */
+#detailModal .col-md-5 {
+    border-left: 1px solid #dee2e6;
+}
+
+#detailModal .col-md-5 > div {
+    height: 100% !important;
+    padding: 0.75rem;
+    overflow-y: auto !important;
+}
+
+/* Typography yang pas */
+#detailModal h6 {
+    font-size: 0.85rem !important;
+    margin-bottom: 0.5rem !important;
+    line-height: 1.2 !important;
+}
+
+#detailModal p {
+    font-size: 0.75rem !important;
+    line-height: 1.3 !important;
+    margin-bottom: 0.25rem !important;
+}
+
+#detailModal span:not(.badge) {
+    font-size: 0.75rem !important;
+    line-height: 1.3 !important;
+}
+
+#detailModal small {
+    font-size: 0.7rem !important;
+    line-height: 1.2 !important;
+}
+
+/* Badge lebih kecil */
+#detailModal .badge {
+    font-size: 0.65rem !important;
+    padding: 0.15rem 0.35rem !important;
+    margin: 0.05rem !important;
+    border-radius: 3px !important;
+}
+
+/* Foto styling */
+#detailModal img {
+    max-height: 200px !important;
+    width: auto !important;
+    object-fit: contain !important;
+    transition: transform 0.3s ease;
+}
+
+#detailModal img:hover {
+    transform: scale(1.02);
+}
+
+/* Container foto dengan min-height */
+#detailModal .position-relative {
+    min-height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Button zoom lebih kecil */
+#detailModal .position-relative .btn-info {
+    background: rgba(23, 162, 184, 0.9) !important;
+    border: 1px solid rgba(255,255,255,0.3) !important;
+    width: 24px !important;
+    height: 24px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+#detailModal .position-relative .btn-info i {
+    font-size: 0.7rem !important;
+}
+
+/* Button aksi lebih kecil */
+#detailModal .modal-footer .btn {
+    font-size: 0.75rem !important;
+    padding: 0.2rem 0.5rem !important;
+}
+
+/* Scrollbar styling */
+#detailModal .col-md-7 > div::-webkit-scrollbar,
+#detailModal .col-md-5 > div::-webkit-scrollbar {
+    width: 3px;
+}
+
+#detailModal .col-md-7 > div::-webkit-scrollbar-track,
+#detailModal .col-md-5 > div::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 2px;
+}
+
+#detailModal .col-md-7 > div::-webkit-scrollbar-thumb,
+#detailModal .col-md-5 > div::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 2px;
+}
+
+#detailModal .col-md-7 > div::-webkit-scrollbar-thumb:hover,
+#detailModal .col-md-5 > div::-webkit-scrollbar-thumb:hover {
+    background: #a8a8a8;
+}
+
+/* Scrollbar untuk text box */
+#detailModal .bg-light::-webkit-scrollbar {
+    width: 2px;
+}
+
+#detailModal .bg-light::-webkit-scrollbar-thumb {
+    background: #a0a0a0;
+}
+
+/* ================= MODAL GAMBAR FULL SIZE ================= */
+#imageModal .modal-xl {
+    max-width: 95vw !important;
+}
+
+#imageModal .modal-content {
+    background: #000;
+    border-radius: 0;
+    border: none;
+    box-shadow: 0 0 30px rgba(0,0,0,0.5);
+}
+
+#imageModal .modal-header {
+    background: rgba(0,0,0,0.9);
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    padding: 0.5rem 1rem;
+}
+
+#imageModal .modal-body {
+    background: #000;
+    padding: 0;
+    min-height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#imageModal img {
+    max-width: 100%;
+    max-height: 70vh;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+#imageModal .modal-footer {
+    background: rgba(0,0,0,0.9);
+    border-top: 1px solid rgba(255,255,255,0.1);
+    padding: 0.5rem 1rem;
+}
+
+#imageModal .btn-outline-light {
+    border-color: rgba(255,255,255,0.3);
+    color: rgba(255,255,255,0.8);
+    transition: all 0.3s ease;
+    padding: 0.25rem 0.5rem;
+    font-size: 0.8rem;
+}
+
+#imageModal .btn-outline-light:hover {
+    background: rgba(255,255,255,0.1);
+    border-color: rgba(255,255,255,0.5);
+    color: #fff;
+    transform: translateY(-1px);
+}
+
+/* ================= MODAL BALAS ================= */
+#balasModal .modal-dialog {
+    max-width: 600px;
+}
+
+#balasModal .modal-content {
+    border-radius: 10px;
+    border: none;
+}
+
+#balasModal .modal-header {
+    background: linear-gradient(135deg, #dc3545 0%, #c82333 100%);
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+#balasModal textarea {
+    font-size: 0.85rem !important;
+    line-height: 1.5;
+}
+
+#balasModal textarea:focus {
+    border-color: #dc3545;
+    box-shadow: 0 0 0 0.15rem rgba(220, 53, 69, 0.15);
+}
+
+#balasModal .alert-info {
+    background: rgba(13, 202, 240, 0.1);
+    border-left: 3px solid #0dcaf0;
+}
+
+/* ================= MODAL DELETE ================= */
+#modalDelete .modal-content {
+    border-radius: 12px;
+    border: none;
+}
+
+#modalDelete .modal-body {
+    padding: 1.5rem !important;
+}
+
+#modalDelete .btn-danger {
+    background-color: #dc3545;
+    border-color: #dc3545;
+    font-size: 0.85rem;
+    padding: 0.4rem 1.5rem;
+}
+
+#modalDelete .btn-outline-secondary {
+    font-size: 0.85rem;
+    padding: 0.4rem 1.5rem;
+}
+
+#modalDelete .btn-danger:hover {
+    background-color: #c82333;
+    border-color: #bd2130;
+}
+
+/* ================= ANIMATIONS ================= */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.card {
+    animation: fadeIn 0.5s ease-out;
+}
+
+.modal.fade.show .modal-dialog {
+    animation: slideIn 0.3s ease;
+}
+
+/* Animation untuk modal */
+#nisnContainer, #editNisnContainer {
+    transition: all 0.3s ease-in-out;
+}
+
+/* ================= ALERT & NOTIFICATION ================= */
+.alert-info {
+    background-color: rgba(13, 202, 240, 0.1);
+    border-color: rgba(13, 202, 240, 0.2);
+    margin-bottom: 0.75rem;
+}
+
+/* Spacing untuk empty state */
+.text-center.py-4 {
+    padding-top: 1.5rem !important;
+    padding-bottom: 1.5rem !important;
+}
+
+/* ================= RESPONSIVE GRID ================= */
+/* Responsive Grid */
+@media (min-width: 1200px) {
+    .col-xxl-3 {
+        width: 25% !important;
+    }
+}
+
+@media (min-width: 992px) {
+    .col-xl-3 {
+        width: 25% !important;
+    }
+}
+
+@media (max-width: 991px) and (min-width: 768px) {
+    .col-md-6 {
+        width: 50% !important;
+    }
+}
+
+@media (max-width: 767px) {
+    .col-sm-6 {
+        width: 50% !important;
+    }
+}
+
+@media (max-width: 576px) {
+    .col-12 {
+        width: 100% !important;
+    }
+}
+
+/* ================= RESPONSIVE BREAKPOINTS ================= */
+@media (max-width: 992px) {
+    /* Modal detail tablet */
+    #detailModal .modal-lg {
+        max-width: 95% !important;
+    }
+    
+    #detailModal .col-md-7,
+    #detailModal .col-md-5 {
+        width: 100% !important;
+        height: auto !important;
+    }
+    
+    #detailModal .col-md-5 {
+        border-left: none !important;
+        border-top: 1px solid #dee2e6 !important;
+        max-height: 300px !important;
+    }
+    
+    #detailModal .row {
+        flex-direction: column !important;
+    }
+    
+    #detailModal img {
+        max-height: 150px !important;
+    }
+    
+    #detailModal .position-relative {
+        min-height: 150px !important;
+    }
+}
+
+@media (max-width: 768px) {
+    /* Table responsive */
+    .card-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.75rem;
+    }
+    
+    .search-container {
+        width: 100% !important;
+    }
+    
+    .table-sm th,
+    .table-sm td {
+        padding: 0.4rem 0.6rem !important;
+        font-size: 0.8rem !important;
+    }
+    
+    .table-responsive-sm {
+        font-size: 0.78rem;
+    }
+    
+    .btn-sm {
+        padding: 0.2rem 0.4rem !important;
+        font-size: 0.8rem !important;
+    }
+    
+    /* Kolom disesuaikan untuk mobile */
+    td:nth-child(2) { /* Username/Username */
+        max-width: 100px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+    
+    td:nth-child(3) { /* Nama */
+        max-width: 150px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+    
+    td:nth-child(5) { /* Jurusan */
+        max-width: 70px;
+    }
+    
+    .badge {
+        font-size: 0.7rem !important;
+        padding: 0.2rem 0.4rem !important;
+    }
+    
+    /* Text pada tombol tambah disembunyikan di mobile */
+    .btn-danger .me-1 {
+        margin-right: 0.25rem !important;
+    }
+    
+    .btn-danger span {
+        font-size: 0.8rem !important;
+    }
+    
+    /* Modal detail mobile */
+    #detailModal .modal-content {
+        max-height: 90vh !important;
+    }
+    
+    #detailModal .col-md-5 {
+        max-height: 250px !important;
+    }
+    
+    #detailModal img {
+        max-height: 120px !important;
+    }
+    
+    #detailModal .modal-footer {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    #detailModal .modal-footer .btn {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    /* Modal gambar mobile */
+    #imageModal .modal-xl {
+        max-width: 100vw !important;
+        margin: 0;
+        height: 100vh;
+    }
+    
+    #imageModal .modal-content {
+        height: 100vh;
+        border-radius: 0;
+    }
+    
+    #imageModal img {
+        max-height: 60vh;
+    }
+    
+    #imageModal .modal-footer > div {
+        flex-direction: column;
+        gap: 0.5rem;
+        text-align: center;
+    }
+    
+    /* Modal balas mobile */
+    #balasModal .modal-dialog {
+        max-width: 95%;
+        margin: 0.5rem auto;
+    }
+    
+    /* Pagination mobile */
+    .d-flex.justify-content-between {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    .pagination {
+        justify-content: center;
+    }
+    
+    /* Header responsive */
+    .card-header .d-flex {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.5rem;
+    }
+    
+    .card-header h6 {
+        text-align: center;
+    }
+    
+    .card-header #exportButtons {
+        display: flex;
+        justify-content: center;
+    }
+}
+
+/* Untuk layar sangat kecil */
+@media (max-width: 480px) {
+    .table-sm th:nth-child(2), 
+    .table-sm td:nth-child(2) {
+        max-width: 80px;
+    }
+    
+    .table-sm th:nth-child(3), 
+    .table-sm td:nth-child(3) {
+        max-width: 120px;
+    }
+    
+    .pagination-red .page-link {
+        padding: 0.25rem 0.5rem !important;
+        font-size: 0.75rem !important;
+    }
+    
+    /* Modal detail mobile kecil */
+    #detailModal .col-md-7 > div,
+    #detailModal .col-md-5 > div {
+        padding: 0.5rem !important;
+    }
+    
+    #detailModal h6 {
+        font-size: 0.8rem !important;
+    }
+    
+    #detailModal p, #detailModal span {
+        font-size: 0.7rem !important;
+    }
+    
+    #detailModal small {
+        font-size: 0.65rem !important;
+    }
+    
+    #detailModal img {
+        max-height: 100px !important;
+    }
+    
+    #detailModal .col-md-5 {
+        max-height: 200px !important;
+    }
+    
+    #detailModal .badge {
+        font-size: 0.6rem !important;
+        padding: 0.1rem 0.3rem !important;
+    }
+    
+    /* Row dan button group */
+    .row.g-2 > div {
+        margin-bottom: 0.5rem;
+    }
+    
+    .btn-group.w-100 {
+        flex-wrap: nowrap;
+    }
+    
+    .btn-group .btn {
+        font-size: 0.7rem !important;
+        padding: 0.1rem 0.3rem !important;
+    }
+    
+    .table-responsive-sm {
+        margin: 0 -0.75rem;
+    }
+    
+    /* Alert info mobile */
+    .alert-info {
+        flex-direction: column;
+        text-align: center;
+        gap: 0.5rem;
+    }
+}
+
+/* ================= SCROLLBAR CUSTOM ================= */
+.table-responsive::-webkit-scrollbar {
+    height: 6px;
+}
+
+.table-responsive::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+.table-responsive::-webkit-scrollbar-thumb {
+    background: #dc3545;
+    border-radius: 10px;
+}
+
+.table-responsive::-webkit-scrollbar-thumb:hover {
+    background: #c82333;
+}
+
+.modal-body::-webkit-scrollbar {
+    width: 6px;
+}
+
+.modal-body::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+.modal-body::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 10px;
+}
+
+.modal-body::-webkit-scrollbar-thumb:hover {
+    background: #a8a8a8;
+}
+    /* Pastikan konten pas dalam satu layar */
+    .container-fluid {
+        padding-top: 10px;
+        padding-bottom: 10px;
+    }
+    
+    /* Card dengan efek hover minimal */
+    .card {
+        transition: all 0.2s ease;
+    }
+    
+    .card:hover {
+        transform: translateY(-1px);
+    }
